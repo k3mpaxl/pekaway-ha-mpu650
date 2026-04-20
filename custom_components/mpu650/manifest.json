@@ -1,13 +1,19 @@
 {
   "domain": "mpu650",
   "name": "MPU-6050 Tilt Sensor",
-  "version": "2.0.0",
-  "documentation": "https://github.com/k3mpaxl/pekaway-ha-mpu650",
-  "issue_tracker": "https://github.com/k3mpaxl/pekaway-ha-mpu650/issues",
-  "codeowners": ["@k3mpaxl"],
+  "codeowners": [
+    "@k3mpaxl"
+  ],
   "config_flow": true,
+  "documentation": "https://github.com/k3mpaxl/pekaway-ha-mpu650",
   "integration_type": "device",
   "iot_class": "local_polling",
-  "loggers": ["custom_components.mpu650"],
-  "requirements": ["smbus2>=0.4.2"]
+  "issue_tracker": "https://github.com/k3mpaxl/pekaway-ha-mpu650/issues",
+  "loggers": [
+    "custom_components.mpu650"
+  ],
+  "requirements": [
+    "smbus2>=0.4.2"
+  ],
+  "version": "2.0.0"
 }
