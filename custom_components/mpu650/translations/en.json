@@ -1,0 +1,69 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Set up MPU-6050",
+        "description": "Specify the I²C bus and address of the MPU-6050.",
+        "data": {
+          "i2c_bus": "I²C bus",
+          "i2c_address": "I²C address (decimal, 0x68 = 104)"
+        },
+        "data_description": {
+          "i2c_bus": "I²C bus number on the Raspberry Pi (typically 1).",
+          "i2c_address": "7-bit address of the sensor. Default 104 (0x68), alternative 105 (0x69)."
+        }
+      },
+      "reconfigure": {
+        "title": "Reconfigure MPU-6050",
+        "description": "Change the bus or address if the sensor has moved.",
+        "data": {
+          "i2c_bus": "I²C bus",
+          "i2c_address": "I²C address"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "No device can be reached at the given bus / address.",
+      "unknown": "Unexpected error."
+    },
+    "abort": {
+      "already_configured": "This MPU-6050 is already configured.",
+      "wrong_device": "A different device responds at this address than the one originally configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "MPU-6050 options",
+        "data": {
+          "scan_interval": "Scan interval (seconds)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "x_angle": {
+        "name": "X tilt"
+      },
+      "y_angle": {
+        "name": "Y tilt"
+      }
+    },
+    "switch": {
+      "enable": {
+        "name": "Sensor active"
+      }
+    },
+    "button": {
+      "calibrate": {
+        "name": "Calibrate zero point"
+      }
+    }
+  },
+  "exceptions": {
+    "calibration_failed": {
+      "message": "Calibration failed: {error}"
+    }
+  }
+}
