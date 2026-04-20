@@ -11,7 +11,7 @@ MANUFACTURER = "InvenSense"
 MODEL = "MPU-6050"
 
 # ---- MPU-6050 I²C registers ---------------------------------------------
-MPU_ADDR_DEFAULT = 0x68
+MPU_ADDR_DEFAULT = 0x69  # VAN PI CORE board has AD0 pulled high
 MPU_PWR_MGMT_1 = 0x6B
 MPU_ACCEL_XOUT_H = 0x3B
 MPU_ACCEL_YOUT_H = 0x3D

@@ -6,11 +6,11 @@
         "description": "Specify the I²C bus and address of the MPU-6050.",
         "data": {
           "i2c_bus": "I²C bus",
-          "i2c_address": "I²C address (decimal, 0x68 = 104)"
+          "i2c_address": "I²C address (decimal, 0x69 = 105)"
         },
         "data_description": {
           "i2c_bus": "I²C bus number on the Raspberry Pi (typically 1).",
-          "i2c_address": "7-bit address of the sensor. Default 104 (0x68), alternative 105 (0x69)."
+          "i2c_address": "7-bit address of the sensor. Default 105 (0x69) for VAN PI CORE, alternative 104 (0x68)."
         }
       },
       "reconfigure": {
